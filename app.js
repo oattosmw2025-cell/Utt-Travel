@@ -142,7 +142,7 @@ function creditHTML(key) {
   if (c.ai) return "ภาพประกอบสร้างด้วย AI";
   return `📷 <a href="${c.page}" target="_blank" rel="noopener">${shortArtist(c.artist)}</a> · ${c.license}`;
 }
-const src = (key) => `images/${key}.jpg`;
+const src = (key) => `images/Image/${key}.jpg`;`;
 
 /* ---------- Renderers ---------- */
 function placeCard(p, i) {
