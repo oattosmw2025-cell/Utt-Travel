@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>เที่ยวอุตรดิตถ์ — แหล่งท่องเที่ยว ของกิน และที่พัก | Uttaradit Travel Guide</title>
+  <meta name="description" content="คู่มือเที่ยวจังหวัดอุตรดิตถ์ เมืองลับแล เขื่อนสิริกิติ์ ภูสอยดาว วัดพระแท่นศิลาอาสน์ ข้าวพันผัก ทุเรียนหลงลับแล และที่พักแนะนำ พร้อมรูปอ้างอิง" />
+  <meta property="og:title" content="เที่ยวอุตรดิตถ์ — เมืองลับแล ริมน่าน" />
+  <meta property="og:image" content="images/ferry.jpg" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23214f3f'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23e9b949' font-family='serif'%3Eอ%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600&family=Noto+Serif+Thai:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <div class="wrap nav__inner">
+      <a href="#top" class="brand" id="brandLink">
+        <span class="brand__th">อุตรดิตถ์</span><span class="brand__en">Uttaradit</span>
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-label="เปิดเมนู" aria-expanded="false"><span></span><span></span><span></span></button>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#places" id="nav-places">ที่เที่ยว</a></li>
+        <li><a href="#food" id="nav-food">ของกิน</a></li>
+        <li><a href="#stay" id="nav-stay">ที่พัก</a></li>
+        <li><a href="#plan" id="nav-plan">ทริป 2 วัน</a></li>
+        <li><a href="#refs" id="nav-refs">อ้างอิงรูป</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <img class="hero__img" src="images/ferry.jpg" alt="แพขนานยนต์และเรือหาปลาบนแม่น้ำน่าน เหนือเขื่อนสิริกิติ์" fetchpriority="high" />
+      <div class="wrap hero__content">
+        <p class="hero__kicker">เมืองลับแล · ริมแม่น้ำน่าน</p>
+        <h1>เที่ยวอุตรดิตถ์ เมืองแห่งผู้กล้า</h1>
+        <p class="hero__lead">ตั้งแคมป์ท่ามกลางทุ่งสนบนภูสอยดาว ล่องเขื่อนดินที่ใหญ่ที่สุดของไทย ไหว้พระแท่นศิลาอาสน์ แล้วปิดท้ายด้วยข้าวพันผักและทุเรียนหลงลับแลแท้ ๆ</p>
+        <div class="hero__cta">
+          <a href="#places" class="btn btn--primary" id="cta-places">เริ่มสำรวจที่เที่ยว →</a>
+          <a href="#plan" class="btn btn--ghost" id="cta-plan">ดูทริปแนะนำ 2 วัน</a>
+        </div>
+      </div>
+      <small class="hero__credit" id="heroCredit"></small>
+    </section>
+
+    <!-- Quick facts -->
+    <section class="facts" aria-label="ข้อมูลสั้น ๆ">
+      <div class="wrap facts__grid">
+        <div class="fact"><div class="fact__num">~490 กม.</div><div class="fact__label">จากกรุงเทพฯ ทางรถยนต์</div></div>
+        <div class="fact"><div class="fact__num">9 อำเภอ</div><div class="fact__label">ประตูสู่ภาคเหนือตอนล่าง</div></div>
+        <div class="fact"><div class="fact__num">พ.ย. – ก.พ.</div><div class="fact__label">ช่วงอากาศเย็น เที่ยวสบาย</div></div>
+        <div class="fact"><div class="fact__num">พ.ค. – ก.ค.</div><div class="fact__label">ฤดูทุเรียนหลงลับแล</div></div>
+      </div>
+    </section>
+
+    <!-- Attractions -->
+    <section class="section" id="places">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <div>
+            <span class="eyebrow">แหล่งท่องเที่ยว</span>
+            <h2>ที่เที่ยวห้ามพลาด</h2>
+            <p>จากยอดดอยสู่ริมน้ำ และจากวัดเก่าแก่สู่วีรกรรมพระยาพิชัยดาบหัก — คลิกที่รูปเพื่อดูภาพขยายพร้อมเครดิตผู้ถ่าย</p>
+          </div>
+          <div class="chips" role="group" aria-label="กรองประเภท" id="placeFilters">
+            <button class="chip" aria-pressed="true" data-filter="all" id="filter-all">ทั้งหมด</button>
+            <button class="chip" aria-pressed="false" data-filter="nature" id="filter-nature">ธรรมชาติ</button>
+            <button class="chip" aria-pressed="false" data-filter="temple" id="filter-temple">วัด & ประวัติศาสตร์</button>
+            <button class="chip" aria-pressed="false" data-filter="city" id="filter-city">ในเมือง</button>
+          </div>
+        </div>
+        <div class="grid" id="placeGrid"></div>
+      </div>
+    </section>
+
+    <!-- Food -->
+    <section class="section section--alt" id="food">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <div>
+            <span class="eyebrow">แหล่งที่กิน</span>
+            <h2>ชิมรสชาติเมืองลับแล</h2>
+            <p>อาหารพื้นถิ่นที่หากินที่อื่นได้ยาก ทำจากแป้งข้าวเจ้า ผักสวนครัว และผลไม้จากสวนบนภูเขา</p>
+          </div>
+        </div>
+        <div class="food-layout">
+          <div class="dish-grid" id="dishGrid"></div>
+          <aside class="eat-list reveal" aria-labelledby="eatTitle">
+            <h3 id="eatTitle">ไปกินที่ไหนดี</h3>
+            <p>ร้านและย่านที่คนท้องถิ่นแนะนำ</p>
+            <div id="eatList"></div>
+            <div class="season"><strong>ปฏิทินผลไม้:</strong> ทุเรียนหลง-หลินลับแล ราว พ.ค.–ก.ค. · ลางสาดลับแล ราว ส.ค.–ก.ย. · งานเทศกาลผลไม้ลับแลมักจัดช่วงมิถุนายน</div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stay -->
+    <section class="section" id="stay">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <div>
+            <span class="eyebrow">ที่พัก</span>
+            <h2>เลือกพักตามสไตล์ทริป</h2>
+            <p>แบ่งตามย่าน เพื่อให้เลือกที่พักใกล้จุดหมายได้ง่าย กด “แผนที่” เพื่อดูตำแหน่งและรีวิวล่าสุดบน Google Maps</p>
+          </div>
+        </div>
+        <div class="zones" id="zoneList"></div>
+      </div>
+    </section>
+
+    <!-- Trip plan -->
+    <section class="section section--alt" id="plan">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <div>
+            <span class="eyebrow">เส้นทางแนะนำ</span>
+            <h2>ทริปอุตรดิตถ์ 2 วัน 1 คืน</h2>
+            <p>เส้นทางสายวัฒนธรรมและธรรมชาติ ขับรถสบาย ๆ ไม่เร่งรีบ (ถ้าจะขึ้นภูสอยดาว แนะนำเพิ่มอีก 1–2 วัน)</p>
+          </div>
+        </div>
+        <div class="plan">
+          <article class="day reveal">
+            <h3><span>วันที่ 1</span> เมืองเก่า & ลับแล</h3>
+            <ol class="timeline">
+              <li><time>08:00</time><div>สักการะอนุสาวรีย์พระยาพิชัยดาบหัก หน้าศาลากลางจังหวัด</div></li>
+              <li><time>09:30</time><div>เข้าเมืองลับแล ไหว้พระที่วัดพระแท่นศิลาอาสน์</div></li>
+              <li><time>11:00</time><div>ชมรอยพระพุทธบาทคู่ วัดพระยืนพุทธบาทยุคล</div></li>
+              <li><time>12:00</time><div>มื้อเที่ยง ข้าวพันผัก ร้านพื้นเมืองลับแล</div></li>
+              <li><time>14:00</time><div>บ่อเหล็กน้ำพี้ ต้นกำเนิดดาบเหล็กน้ำพี้</div></li>
+              <li><time>17:00</time><div>เดินเล่นริมแม่น้ำน่าน หาของกินตลาดเย็นในเมือง</div></li>
+            </ol>
+          </article>
+          <article class="day reveal">
+            <h3><span>วันที่ 2</span> เขื่อน & วัดพระฝาง</h3>
+            <ol class="timeline">
+              <li><time>07:30</time><div>ตักบาตร / อาหารเช้าในเมือง</div></li>
+              <li><time>09:00</time><div>วัดพระฝาง เมืองสวางคบุรีโบราณ</div></li>
+              <li><time>11:00</time><div>เขื่อนสิริกิติ์ ชมสันเขื่อนและสวนสาธารณะ</div></li>
+              <li><time>12:30</time><div>มื้อเที่ยงเมนูปลาน้ำจืดริมเขื่อน</div></li>
+              <li><time>14:30</time><div>พุทธมณฑลอุตรดิตถ์ ไหว้พระองค์ใหญ่</div></li>
+              <li><time>16:00</time><div>ซื้อของฝาก: ข้าวแคบ หมี่พัน ทุเรียนกวน</div></li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- References -->
+    <section class="section" id="refs">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <div>
+            <span class="eyebrow">อ้างอิง</span>
+            <h2>แหล่งที่มาของรูปภาพ</h2>
+            <p>ภาพถ่ายสถานที่จริงทั้งหมดมาจาก Wikimedia Commons ใช้ภายใต้สัญญาอนุญาตที่ระบุ ส่วนภาพที่มีป้าย “ภาพประกอบ AI” สร้างขึ้นเพื่อประกอบเนื้อหาเท่านั้น</p>
+          </div>
+        </div>
+        <ul class="refs" id="refList"></ul>
+        <p class="note">ข้อมูลเวลาเปิด–ปิด ฤดูกาล และที่พัก อาจเปลี่ยนแปลงได้ โปรดตรวจสอบกับสถานที่หรือ ททท. สำนักงานอุตรดิตถ์ (ททท. 1672) ก่อนเดินทาง</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <div><strong>เที่ยวอุตรดิตถ์</strong><br />คู่มือท่องเที่ยวเมืองลับแล ริมแม่น้ำน่าน</div>
+      <div>ภาพถ่าย © เจ้าของผลงานตามที่ระบุ · Wikimedia Commons</div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="ภาพขยาย">
+    <button class="lightbox__close" id="lightboxClose" aria-label="ปิด">×</button>
+    <figure><img id="lightboxImg" alt="" /><figcaption id="lightboxCap"></figcaption></figure>
+  </div>
+
+  <script src="images/credits.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
